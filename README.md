@@ -34,6 +34,7 @@ Project file: `api-tests-soapui-project.xml`
 | TestCase | Input | Expected | Type | Assertions |
 |---|---|---|---|---|
 | CapitalCityTest | PL | Warsaw | Positive | SOAP Response, Not SOAP Fault, XPath Match |
+| CountryListTest | – | full country list, Poland included | Positive | Not SOAP Fault, Response SLA, XPath Match: `Country count` (`count()` on list elements), XPath Match: `Poland in country list` (filtered by ISO code) |
 
 ## Found issues
 
@@ -50,7 +51,7 @@ Project file: `api-tests-soapui-project.xml`
 
 ## Roadmap
 
-- [ ] CountryInfoService: nested elements, XPath Count on lists, Property Transfer between requests
+- [x] CountryInfoService: nested elements, XPath Count on lists, Property Transfer between requests
 - [ ] Boundary and invalid input tests (int overflow, non-numeric input, integer division)
 - [ ] SOAP MockService
 - [ ] REST API tests (Restful-Booker): CRUD, token auth, JsonPath assertions
