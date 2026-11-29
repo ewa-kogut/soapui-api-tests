@@ -51,7 +51,8 @@ Project file: `api-tests-soapui-project.xml`
 
 ## Roadmap
 
-- [x] CountryInfoService: nested elements, XPath Count on lists, Property Transfer between requests
+- [x] CountryInfoService: nested elements and XPath on lists (count, filter by condition)
+- [ ] CountryInfoService: Property Transfer between requests
 - [ ] Boundary and invalid input tests (int overflow, non-numeric input, integer division)
 - [ ] SOAP MockService
 - [ ] REST API tests (Restful-Booker): CRUD, token auth, JsonPath assertions
